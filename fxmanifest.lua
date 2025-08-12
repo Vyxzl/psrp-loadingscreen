@@ -2,6 +2,8 @@
 fx_version 'cerulean'
 game 'gta5'
 
+author 'vyxzl'
+
 -- Loading screen HTML file
 loadscreen 'index.html'
 
